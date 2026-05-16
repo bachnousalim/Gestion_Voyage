@@ -155,13 +155,13 @@
         <form th:action="@{/login1}" method="POST">
             <!-- Email Input -->
             <div class="form-floating">
-                <input type="text" class="form-control" id="emailInput" name="username" placeholder="name@example.com">
+                <input type="text" class="form-control" id="emailInput" name="username" autocomplete="username" placeholder="name@example.com">
                 <label for="emailInput">Username</label>
             </div>
 
             <!-- Password Input -->
             <div class="form-floating">
-                <input type="password" class="form-control" name="password" id="passwordInput" placeholder="Password">
+                <input type="password" class="form-control" name="password" id="passwordInput" autocomplete="current-password" placeholder="Password">
                 <label for="passwordInput">Password</label>
             </div>
 
